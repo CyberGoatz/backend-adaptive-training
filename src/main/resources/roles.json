@@ -16,7 +16,7 @@
   },
   {
     "role_type": "ROLE_ADAPTIVE_TRAINING_TRAINEE",
-    "default": true,
-    "description": "This role is default and will allow you to access adaptive training run and play a game in CyberRangeCZ Platform Adaptive Training."
+    "default": false,
+    "description": "This role will allow you to access adaptive training run and play a game in CyberRangeCZ Platform Adaptive Training."
   }
 ]
